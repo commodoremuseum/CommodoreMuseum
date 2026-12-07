@@ -1,4 +1,14 @@
-## Hi there 👋
+# Commodore Computer Museum
+
+Building a large proprietary Commodore Computer Museum website (\~19,000 pages) with a full C64/Amiga game database, video embeds, and history content.
+
+The site is being developed primarily with **Grokbot**.  
+Also using Grok for research and rewriting of the book *Legacy: The Untold Story of Commodore Computers in New Zealand*.
+
+Public presence:
+- X: https://x.com/MuseumCommodore
+- YouTube: https://www.youtube.com/@CommodoreComputerMuseum
+- Linktree: https://linktr.ee/commodore_computer_museum
 
 <!--
 **commodoremuseum/CommodoreMuseum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
